@@ -1,0 +1,22 @@
+{
+  "source": "process-de",
+  "name": "PROCESS (Vogel)",
+  "category": "media",
+  "scraped_at": "2026-12-04T14:09:58.012267Z",
+  "items": [
+    {
+      "id": "6d081054821b3553",
+      "title": "Infraleuna modernisiert Trinkwasserwerk mit Umkehrosmose-Anlage",
+      "link": "https://www.process.vogel.de/trinkwasserwerk-daspig-leuna-modernisierung-umkehrosmose-a-0b84b75a6f90970adc4588e27106f5a1/",
+      "published": "2026-12-04",
+      "summary": "Das Trinkwasserwerk Daspig in Leuna ist nach 30 Jahren Betrieb umfassend modernisiert worden. Rund eine Million Euro investierte der Chemieparkbetreiber Infraleuna in eine neue Umkehrosmoseanlage, die den Strombedarf der Trinkwasseraufbereitung um 12,5 % senkt."
+    },
+    {
+      "id": "0a670ef36d03fb43",
+      "title": "Das tut sich an den Spitzen der Prozessindustrie",
+      "link": "https://www.process.vogel.de/das-tut-sich-an-den-spitzen-der-prozessindustrie-a-784b97c3d796d9e9cf2d633a94e36004/",
+      "published": "2026-12-03",
+      "summary": "Air Products, Lonza, KBR, Daiichi Sankyo und weitere Unternehmen aus der Prozessindustrie melden Veränderungen an ihrer Spitze. Beim VCI wird Markus Steilemann zur dritten Amtsperiode wiedergewählt. PROCESS fasst die aktuellen Personalmeldungen zusammen."
+    }
+  ]
+}
