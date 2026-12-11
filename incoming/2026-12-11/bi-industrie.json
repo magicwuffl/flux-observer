@@ -1,0 +1,22 @@
+{
+  "source": "bi-industrie",
+  "name": "B&I Industrie-Zeitung (Betriebstechnik)",
+  "category": "media",
+  "scraped_at": "2026-12-11T22:42:08.903183Z",
+  "items": [
+    {
+      "id": "8bacc6823151f4c5",
+      "title": "Bilfinger realisiert Wärmespeicher für Frankfurt",
+      "link": "https://www.b-und-i.de/bilfinger-waermespeicher-frankfurt-mainova/",
+      "published": "2026-12-10",
+      "summary": "Bilfinger realisiert für Mainova einen 64 Meter hohen Fernwärmespeicher in Frankfurt mit 51.000 m³ Fassungsvermögen und über 2.000 MWh Kapazität."
+    },
+    {
+      "id": "0cb5dece7d8f9dc0",
+      "title": "Messdaten für die Bauwerksrestaurierung",
+      "link": "https://www.b-und-i.de/messdaten-bauwerksrestaurierung-ahlborn-almemo/",
+      "published": "2026-12-10",
+      "summary": "Das Almemo-Messsystem von Ahlborn erfasst Temperatur, Feuchte, Wärmefluss und mehr – für präzise Bauwerksrestaurierung und Sanierung."
+    }
+  ]
+}
