@@ -1,0 +1,22 @@
+{
+  "source": "process-de",
+  "name": "PROCESS (Vogel)",
+  "category": "media",
+  "scraped_at": "2026-12-16T16:30:51.300857Z",
+  "items": [
+    {
+      "id": "fa20415ab0632a6f",
+      "title": "Neue Anlage im Chemiepark Marl erzeugt Kraftstoff aus Luft und Wasser",
+      "link": "https://www.process.vogel.de/deutsche-umwelthilfe-klagt-gegen-gigantisches-gasprojekt-in-niedersachsen-a-ede5d4d89313abf941d51726ead02fcb/",
+      "published": "2026-12-16",
+      "summary": "Im ständig aktuellen Newsticker fasst die PROCESS-Redaktion das Geschehen in der Branche kompakt zusammen. Ob Chemie-, Pharma-, oder Lebensmittelindustrie, alle verfahrenstechnischen Themen werden – ebenso wie politische und wirtschaftliche Nachrichten zur Prozessindustrie – zusammengefasst."
+    },
+    {
+      "id": "71974d5fb21d2caa",
+      "title": "Den richtigen Augenblick nutzen: KI-Agenten übernehmen die Auftragserfassung",
+      "link": "https://www.process.vogel.de/den-richtigen-augenblick-nutzen-ki-agenten-uebernehmen-die-auftragserfassung-a-923027698aa9748d53f5bfbb15770583/",
+      "published": "2026-12-15",
+      "summary": "Von der Mail mit Kundenauftrag zum ERP-Eintrag in zehn Minuten statt dreieinhalb Stunden: Der Schweizer Lohnhersteller Konapharma setzt das Supply Chain Operating System Kyrok ein. Im PROCESS-Interview berichten Konapharma-Geschäftsführer Christoph Staub, SAP-Expertin Gerhild Schnitzler und Kyrok-Mitgründer Daniel Hofinger, wie die Implementierung gelang und welche Rolle gepflegte Stammdaten dabei spielen."
+    }
+  ]
+}
