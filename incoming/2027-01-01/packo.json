@@ -1,0 +1,22 @@
+{
+  "source": "packo",
+  "name": "Packo Pumps",
+  "category": "direct",
+  "scraped_at": "2027-01-01T14:13:38.852329Z",
+  "items": [
+    {
+      "id": "377b9ac46c461045",
+      "title": "2",
+      "link": "https://www.packopumps.com/int/en/news/2/?gad_campaignid=14183732777&gad_source=5&gclid=EAIaIQobChMI1MTlzfz-mAMVOafOBh2m4xvsEAEYASABEgIAYPD_BwE&cHash=f212b17fbc03771fa1c591f272d06a0a",
+      "published": null,
+      "summary": ""
+    },
+    {
+      "id": "897f0820b8689404",
+      "title": "3",
+      "link": "https://www.packopumps.com/int/en/news/3/?gad_campaignid=14183732777&gad_source=5&gclid=EAIaIQobChMI1MTlzfz-mAMVOafOBh2m4xvsEAEYASABEgIAYPD_BwE&cHash=f212b17fbc03771fa1c591f272d06a0a",
+      "published": null,
+      "summary": ""
+    }
+  ]
+}
